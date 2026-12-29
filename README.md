@@ -316,6 +316,7 @@ For DAOs, funds, treasury teams, exchanges, and on-chain businesses with audit /
 | 🆓 **CryptFolio** | Open-source portfolio + tax helper | Limited support | 🟢 Live | [cryptfolio.com](https://cryptfolio.com) |
 | 🆓 **BittyTax** | Open-source UK CGT calculator | UK-only | 🟢 Live | [GitHub — BittyTax](https://github.com/BittyTax/BittyTax) |
 | 🆓 **CoinTaxes (Python)** | Open-source script for FIFO/LIFO | Self-host | 🟢 Live | [GitHub — coin-taxes](https://github.com/topics/crypto-tax) |
+| 🆓 🆕 **PolyHype Tax Checker** | Open-source MIT CLI (Hyperliquid & Polymarket) | Free local CSV diagnostics (`--file` 100% offline; `--wallet` read-only Hyperliquid API) + dual-column funding rollup preview; optional paid hosted ZIP exporter at [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev/) | 🟢 Live | [GitHub — polyhype-tax-checker](https://github.com/jimmyhype/polyhype-tax-checker) |
 
 ---
 
